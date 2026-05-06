@@ -10,8 +10,7 @@ import {
 } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { WebView, WebViewNavigation } from 'react-native-webview';
-
-const APP_URL = 'https://opspilot-pqwd.onrender.com/';
+import APP_URL from './config';
 const BRAND_BLUE = '#0073ea';
 
 export default function App() {
